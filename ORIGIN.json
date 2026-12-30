@@ -1,0 +1,67 @@
+{
+  "source": "Last Tram 64 / Nuts Games",
+  "sourceBuild": "0.7.0-alpha.1+f5dfde56.4d90c666.web",
+  "sourceCommit": "f5dfde56694d00cff2e7847c3909f0ae009a4843",
+  "used": {
+    "cover-mira.webp": {
+      "sha256": "f94e83918001a6385ba3b274e523cad17fda2c3d2397d34c7f576677874dcfa5",
+      "bytes": 413158
+    },
+    "characters.png": {
+      "sha256": "c9943fed2aacd64ce26d83b5f08e190983696594e453fbb3295e5f55d6c9b11d",
+      "bytes": 171857
+    },
+    "props.png": {
+      "sha256": "ee9c2c92d142a3760818f226073a8931f765dc15c3fc97ed391006d096374a38",
+      "bytes": 13981
+    },
+    "fx.png": {
+      "sha256": "5cf423b5f5875aa34a1073c0ca9c4c03a233b5df6984b3409a09d3a8fabd584f",
+      "bytes": 12986
+    },
+    "a-architecture.png": {
+      "sha256": "9482b5d5ae104d18f4fabd01d64a4b3803f7f2a3bcc22730a9124f55f81da89f",
+      "bytes": 2744
+    },
+    "a-background.png": {
+      "sha256": "7903dbd6b9ea946e73ac8a0c57899a38844966bbd1b4d6ad6f492ddc498c7ece",
+      "bytes": 434500
+    },
+    "a-lamps-on.png": {
+      "sha256": "2ac7b9635383528fc3e0c21adfee2c2a0cb8a20a6c9dd8b6bcca65ecdaed8ced",
+      "bytes": 4868
+    },
+    "a-lamps-off.png": {
+      "sha256": "c97698b9f0c6b48ff13458011ca6062cb7bd227068a7c1dd17fa5cff83532dd9",
+      "bytes": 2252
+    },
+    "a-floor.png": {
+      "sha256": "935010869829023b1f2e47595f06abd4bb58cc2d9139ecee88d25ca1644ff39b",
+      "bytes": 2585
+    },
+    "a-track-light.png": {
+      "sha256": "206e45bb99c3210e34c459f1a4d8933455f60af7bc67ee968408003122943334",
+      "bytes": 1600
+    },
+    "b-background.png": {
+      "sha256": "7da94a65c640b7f3c60dcb64d00c2fdcfc2fa71e0f990996058ad454526ba7da",
+      "bytes": 406262
+    },
+    "b-lamps-on.png": {
+      "sha256": "9e3470ca57a36910bf5488115de61f69a420b153f0d21860d174703f61fb51ea",
+      "bytes": 4187
+    },
+    "b-lamps-off.png": {
+      "sha256": "5db5d14e3abdaaa2de49dd268cf9b2b3890ba05b63bf2ec2fa35ff6816eab4de",
+      "bytes": 1977
+    },
+    "b-floor.png": {
+      "sha256": "935010869829023b1f2e47595f06abd4bb58cc2d9139ecee88d25ca1644ff39b",
+      "bytes": 2585
+    },
+    "b-track-light.png": {
+      "sha256": "206e45bb99c3210e34c459f1a4d8933455f60af7bc67ee968408003122943334",
+      "bytes": 1600
+    }
+  }
+}
