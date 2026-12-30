@@ -1,0 +1,12 @@
+{
+  "name": "last-tram-64-midnight",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Last Tram 64 Midnight · Nuts Games",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node build.cjs --check && node tests/check.cjs && node tests/boundaries.cjs && node tests/standalone.cjs",
+    "test:browser": "node tests/layout.cjs chrome && node tests/browser.cjs chrome gold && node tests/browser.cjs chrome early"
+  }
+}

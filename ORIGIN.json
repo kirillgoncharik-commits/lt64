@@ -63,5 +63,39 @@
       "sha256": "206e45bb99c3210e34c459f1a4d8933455f60af7bc67ee968408003122943334",
       "bytes": 1600
     }
+  },
+  "reserve": {
+    "a-foreground.png": {
+      "sha256": "0d018f16264ff9b6260dc69d19f87e2ec32717d36ee7b7ee49e07b4287323547",
+      "bytes": 1641
+    },
+    "b-architecture.png": {
+      "sha256": "d75d5560292a7db643ee97d18f30a78e3d2359e2eed8adcb7893e928af987654",
+      "bytes": 2496
+    },
+    "b-foreground.png": {
+      "sha256": "51407ebb4e3b3e0da74cca260a1cfbfea9ffc5c22b0ab5be016927d47cd5fd27",
+      "bytes": 1634
+    },
+    "button_normal.png": {
+      "sha256": "99f9f2e00f4e2148cb1de3297ed9dbb5f9c485c4ea15d89bedbeb0afc6407fba",
+      "bytes": 117
+    },
+    "chief.png": {
+      "sha256": "305da765bfa07113a6ce246c3aa7a3ca68b5ed100933502b8c5eb457b8bf465a",
+      "bytes": 44314
+    },
+    "foreman.png": {
+      "sha256": "17ca4a2a80cde3284747907e4138124fa02a6f0986e5ad42b8f5417b5692bd47",
+      "bytes": 47511
+    },
+    "mark.png": {
+      "sha256": "17270d0d6723658c9ad03329a4a88e2008355160c63600e8ca6a09af27a00408",
+      "bytes": 1221
+    },
+    "warden.png": {
+      "sha256": "2cd0f4db66ad9a1f173b257eb66168f76da1e1d7bd9d66e3a6b623b3e81ffcae",
+      "bytes": 39630
+    }
   }
 }
